@@ -1,18 +1,22 @@
 # Implemented Features
 
-Tasin Rubaet
-24-59081-3
+MD.KHAIRUL ISLAM SABBI
+24-59080-3
 
-Admin Login
-
-As an Admin, I want to log in with my username and password so that I can securely access the system.
+View customer orders
+This task allows shop employees to view customer orders and check complete order details. Employees can efficiently manage and process customer orders.
 Acceptance Criteria:
-* Valid login information allows access to the dashboard.
-* Invalid login information shows an error.
+* Employee can access the customer order list.
+* System displays all available customer orders.
+* Employee can select a specific customer order.
+* System displays customer information.
+* System displays selected flowers and quantities.
+* Employee can view complete order details.
 
-Checklist
-* Create login form
-* Validate username and password
-* Check successful login
-* Check invalid login
-
+Checklist: Customer Order Process
+1.Open customer orders.
+2.View the customer order list.
+3.Select a customer order.
+4.Check customer information.
+5.View selected flowers and quantities.
+6.Verify complete order details.
