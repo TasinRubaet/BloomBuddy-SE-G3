@@ -206,8 +206,26 @@ Show success message
 
 Md.Sabbir Ahamed
 24-59317-3
+
 As an Admin, I want to search for flowers so that I can quickly find specific items.
 Acceptance Criteria:
 * Admin can search flowers by name.
 * Matching results are displayed.
+
+Check List
+Add search field
+Search flowers by name
+
+
+
+Md.Sabbir Ahamed
+24-59317-3
+
+As an Admin, I want to view sales analytics so that I can understand the shop's sales performance.
+Acceptance Criteria:
+* Sales data is displayed in a summary.
+Check List
+Collect sales data
+Display sales summary
+Check analytics view
 
