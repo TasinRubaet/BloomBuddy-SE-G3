@@ -137,4 +137,15 @@ Customer can purchase selected flowers or customized bouquet
 Checklist
 * show order details with confirmation of successful order placement
 
+Tasin Rubaet
+24-59081-3
+As an Admin, I want to update flower stock so that the inventory reflects the current quantity.
+Acceptance Criteria:
+* Admin can change stock quantity.
+* Updated stock is saved.
+Checklist
+* Add stock update option
+* Change flower quantity
+* Save updated stock
+
 
