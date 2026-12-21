@@ -172,3 +172,28 @@ Collect sales data
 Display sales summary
 Check analytics view
 
+
+Md.Sabbir Ahamed
+24-59317-3
+
+Filter flowers by category and price
+The Customer can find flowers according to my preferences.
+Checklist
+Show flowers matching the selected category
+Show price range
+
+
+
+Md.Sabbir Ahamed
+24-59317-3
+
+As an Admin, I want to add new flowers so that they appear in the flower catalog.
+Acceptance Criteria:
+* Required flower information can be entered.
+* A success message appears after adding a flower.
+Check list
+
+Create add flower form
+Add required flower fields
+Save flower information
+Show success message
