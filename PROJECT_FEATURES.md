@@ -138,3 +138,25 @@ Checklist
 * show order details with confirmation of successful order placement
 
 
+Md.Sabbir Ahamed
+24-59317-3
+
+View Freshness_Information
+
+As an Admin, I want to view flower freshness information so that I can monitor the condition of flowers.
+
+Acceptance Criteria:
+
+Freshness information is visible for flower items.
+
+
+Checklist
+Add freshness information
+Display freshness status
+
+Check freshness details
+
+
+
+
+
