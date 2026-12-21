@@ -149,3 +149,20 @@ Checklist
 * Save updated stock
 
 
+
+
+
+
+Tasin Rubaet
+24-59081-3
+
+As an Admin, I want to remove flowers so that unavailable or unwanted items can be deleted from the catalog.
+Acceptance Criteria:
+* Admin can remove a flower item.
+* The system confirms before removal.
+
+Checklist
+* Add remove option
+* Confirm flower removal
+* Remove item from catalog
+
