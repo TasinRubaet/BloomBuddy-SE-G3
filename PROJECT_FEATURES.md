@@ -153,10 +153,22 @@ Freshness information is visible for flower items.
 Checklist
 Add freshness information
 Display freshness status
-
 Check freshness details
 
 
 
+Md.Sabbir Ahamed
+24-59317-3
 
+View Sales Analytics
+As an Admin, I want to view sales analytics so that I can understand the shop's sales performance.
+
+Acceptance Criteria:
+
+Sales data is displayed in a summary.
+
+CheckList
+Collect sales data
+Display sales summary
+Check analytics view
 
