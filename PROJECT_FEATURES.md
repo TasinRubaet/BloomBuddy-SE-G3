@@ -172,3 +172,13 @@ Collect sales data
 Display sales summary
 Check analytics view
 
+
+Md.Sabbir Ahamed
+24-59317-3
+
+Filter flowers by category and price
+The Customer can find flowers according to my preferences.
+Checklist
+Show flowers matching the selected category
+Show price range
+
