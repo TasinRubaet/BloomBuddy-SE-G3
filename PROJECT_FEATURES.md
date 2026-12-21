@@ -114,3 +114,19 @@ View Flower List Tasks:
 Create flower list view.
 Display flower details.
 Check list visibility.
+
+
+
+Tasin Rubaet
+24-59081-3
+
+Feature logout
+As an Admin, I want to log out so that my account remains secure.
+Acceptance Criteria:
+* Logout ends the current session.
+* The system returns to the login page.
+Checklist
+* Create logout option
+* End current session
+* Redirect to login page
+
