@@ -26,6 +26,14 @@ TASFIA ISLAM
 
 24-60481-3
 
+View my order status
+
+This task allows customers to view the current progress of their order.
+
+Checklist: View My Order Status
+
+1\. Show the current status of the placed order.
+
 Select flowers and quantities
 
 This task allows customers to create their preferred bouquet arrangement.
