@@ -22,6 +22,18 @@ Checklist: Customer Order Process
 5.View selected flowers and quantities.
 6.Verify complete order details.
 
+TASFIA ISLAM  
+
+24-60481-3
+
+Select flowers and quantities
+
+This task allows customers to create their preferred bouquet arrangement.
+
+Checklist: Select Flowers and Quantities
+
+1\. Show the selected flowers and quantities in the bouquet builder.
+
 TASFIA ISLAM
 
 24-60481-3
