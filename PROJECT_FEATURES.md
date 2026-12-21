@@ -130,3 +130,11 @@ Checklist
 * End current session
 * Redirect to login page
 
+Tasin Rubaet
+24-59081-3
+
+Customer can purchase selected flowers or customized bouquet
+Checklist
+* show order details with confirmation of successful order placement
+
+
