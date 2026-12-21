@@ -22,6 +22,26 @@ Checklist: Customer Order Process
 5.View selected flowers and quantities.
 6.Verify complete order details.
 
+
+
+TASFIA ISLAM
+
+24-60481-3
+
+View my order history
+
+This task allows customers to review their previous orders. Customers can view their previous order list along with order details.
+
+Acceptance Criteria:
+
+1.System displays the previous order list with order details.
+
+Checklist: View My Order History
+
+1\. Show previous order list with detail.
+
+
+
 TASFIA ISLAM  
 
 24-60481-3
