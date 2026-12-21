@@ -28,6 +28,22 @@ TASFIA ISLAM
 
 24-60481-3
 
+View my bill
+
+This task allows customers to know the total cost of their selected flowers or bouquet.
+
+Acceptance Criteria:
+
+1\. System shows the bill with item details.
+
+2\. System shows the calculated amount.
+
+Checklist: View My Bill
+
+1\. Show the bill with item details.
+
+2\. Show calculated amount.
+
 View my order history
 
 This task allows customers to review their previous orders. Customers can view their previous order list along with order details.
